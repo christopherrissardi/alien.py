@@ -1,31 +1,82 @@
+<div align="center">
 
-# 👽 ALIEN.py - Discord Bot [PROJETO DESCONTINUADO]
+# 👽 Alien.py
 
+**Archived Discord.py utility bot (originally started in 2021) featuring public API lookups, generators, and server utility commands.**
 
-![qamt5fje5pm71](https://github.com/cristopherrissardi/Alien.py/assets/93612872/db5f9ca6-efde-4bec-aa82-94e286c999b7)
+[![Language: Python](https://img.shields.io/badge/Language-Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Framework: discord.py](https://img.shields.io/badge/discord.py-1.7.3-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordpy.readthedocs.io/)
+[![Status: Archived](https://img.shields.io/badge/Status-Archived-lightgrey?style=for-the-badge)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-O projeto em questão é referente a um bot do discord iniciado em Outubro de 2021 com intuito de ser o primeiro bot de consulta de dados de todo o discord. Por falta de recurso e de APIs, não foi possível implementar os recursos que era desejado na época, então por esse motivo o projeto foi descontinuado. Posteriormente vieram outros dois projetos: [Al Capone](https://github.com/cristopherrissardi/Al-Capone-Bot) e [Whois Alien](https://github.com/cristopherrissardi/Whois-Alien-Bot), projeto mais atualizado e ativo atualmente.
+[Overview](#-overview) • [Features](#-features) • [Commands](#-commands) • [Installation](#-installation) • [License](#-license)
 
-A última atualização foi apenas para corrigir algumas falhas que o bot apresentava devido ao tempo e a não atualização do mesmo por vários anos. 
+</div>
 
 ---
 
-## 📃 Change Log - 23/06/2024
+> [!NOTE]
+> **Project Status:** **Alien.py** is a historical/archived project originally started in October 2021 and updated in June 2024 to fix Discord Intents and embed footers. Its modular successor is [**Whois Alien Bot**](https://github.com/christopherrissardi/whois-alien-bot). Some third-party public APIs referenced in `apis.json` may no longer be active.
 
-Foi efetuado a correção do código fonte principal do bot `main.py` para que voltasse a funcionar.
+---
 
-Itens corrigidos:
+## 📖 Overview
 
-- Correção do rodapé de todos os embeds.
-- Correção dos Intents faltantes
+**Alien.py** is a prefix-based (`.`) Discord bot built with `discord.py` and `requests`. It was created as an early learning project to integrate public REST APIs into Discord embeds, alongside utility commands like ping, translation, suggestions, and test data generation.
 
-Correção feita apenas para organizar o repositório e deixar o projeto guardado como recordação do meu primeiro bot desenvolvido "parcialmente".
+---
 
+## ✨ Features
 
-## OBSERVAÇÃO:
+| Feature | Description |
+| :--- | :--- |
+| **🔌 Public API Integration** | Reads endpoint configurations from `apis.json` and formats responses into Discord embeds |
+| **🛠️ Utility Commands** | Includes `.ajuda`, `.infobot`, `.ping`, `.traduzir`, `.sugestao`, and `.gerador` |
+| **☁️ Heroku-Ready** | Includes a `Procfile` and `requirements.txt` for simple PaaS deployment |
 
-- Todas as APIS usadas no projeto são APIS públicas, mesmo aquelas que possuem APIKEY. Algumas das APIs que possuem chave de autenticação estão desativadas!!!
-- O Projeto por si só foi apenas alterado/corrigido itens para que voltasse a funcionar, o resto permanece integro e não foi alterado.
+---
 
- Fiquem a vontade para usar o bot como fonte de inspiração para novos projetos ou até mesmo para estudos.
+## 📂 Project Structure
 
+```text
+alien.py/
+├── apis.json           # Public API endpoint definitions
+├── main.py             # Bot entry point, intents, and command handlers
+├── Procfile            # Process declaration for deployment
+├── requirements.txt    # Python dependencies (discord~=1.7.3, requests~=2.26.0)
+├── LICENSE             # MIT License
+└── README.md           # Project documentation
+```
+
+---
+
+## 🚀 Installation & Usage
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/christopherrissardi/alien.py.git
+cd alien.py
+```
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Configure & Run
+Add your Discord bot token in `main.py` and run:
+```bash
+python main.py
+```
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+<div align="center">
+
+Made with ☕ by [**Christopher Rissardi**](https://github.com/christopherrissardi)
+
+</div>
